@@ -70,8 +70,8 @@
                                         <Image Source="{Binding Image}" Width="50" Height="50" Canvas.Left="5" Canvas.Top="5"/>
                                         <TextBlock Text="{Binding Name}" Canvas.Left="60" Canvas.Top="5" Foreground="White"/>
                                         <TextBlock Text="{Binding Symbol}" Canvas.Left="60" Canvas.Top="25" Foreground="White"/>
-                                        <TextBlock Text="{Binding CurrentPrice, StringFormat={}{0:C}, ConverterCulture=de-DE}" Canvas.Left="200" Canvas.Top="25" Foreground="White"/>
-                                        <TextBlock Text="{Binding MarketCap, StringFormat={}{0:C}, ConverterCulture=de-DE}" Canvas.Left="400" Canvas.Top="25" Foreground="White"/>
+                                        <TextBlock Text="{Binding CurrentPrice, StringFormat={}{0:C}, ConverterCulture=de-DE, TargetNullValue=–}" Canvas.Left="200" Canvas.Top="25" Foreground="White"/>
+                                        <TextBlock Text="{Binding MarketCap, StringFormat={}{0:C}, ConverterCulture=de-DE, TargetNullValue=–}" Canvas.Left="400" Canvas.Top="25" Foreground="White"/>
                                     </Canvas>
                                 </DataTemplate>
                             </ListBox.ItemTemplate>
